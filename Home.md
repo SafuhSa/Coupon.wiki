@@ -2,7 +2,8 @@
 
 # Coupon Design Documents
 
-[Coupon Live(coming soon)](https://github.com/SafuhSa/Coupon)
+[Coupon Live](https://group-qpon.herokuapp.com/#/)
+
 * [MVP list](https://github.com/SafuhSa/Coupon/wiki/MVP-List)
 * [Schema](https://github.com/SafuhSa/Coupon/wiki/Schema)
 * [Sample State](https://github.com/SafuhSa/Coupon/wiki/State-Shape)
